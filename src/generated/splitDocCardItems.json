@@ -301,72 +301,37 @@
     },
     {
       "type": "link",
-      "label": "二、设备接口使用说明",
+      "label": "二、设备相关例程",
       "href": "wiki-tutorial-linux/02"
-    },
-    {
-      "type": "link",
-      "label": "三、设备相关例程",
-      "href": "wiki-tutorial-linux/03"
     }
   ],
   "main-board/robo3588-robot-main-board/wiki-tutorial-openharmony": [
     {
       "type": "link",
-      "label": "一、开发板详情",
+      "label": "一、搭建开发环境",
       "href": "wiki-tutorial-openharmony/01"
     },
     {
       "type": "link",
-      "label": "二、开发板规格",
+      "label": "二、编译调试",
       "href": "wiki-tutorial-openharmony/02"
     },
     {
       "type": "link",
-      "label": "三、开发板应用场景",
+      "label": "三、基础功能验证",
       "href": "wiki-tutorial-openharmony/03"
-    },
-    {
-      "type": "link",
-      "label": "四、搭建开发环境",
-      "href": "wiki-tutorial-openharmony/04"
-    },
-    {
-      "type": "link",
-      "label": "五、编译调试",
-      "href": "wiki-tutorial-openharmony/05"
-    },
-    {
-      "type": "link",
-      "label": "六、基础功能验证",
-      "href": "wiki-tutorial-openharmony/06"
     }
   ],
   "main-board/robo3588-robot-main-board/wiki-tutorial-ubuntu2204": [
     {
       "type": "link",
-      "label": "一、开发板详情",
+      "label": "一、编译调试",
       "href": "wiki-tutorial-ubuntu2204/01"
     },
     {
       "type": "link",
-      "label": "二、开发板规格",
+      "label": "二、基础功能验证",
       "href": "wiki-tutorial-ubuntu2204/02"
-    },
-    {
-      "type": "link",
-      "label": "三、开发板应用场景",
-      "href": "wiki-tutorial-ubuntu2204/03"
-    },
-    {
-      "type": "link",
-      "label": "四、编译调试",
-      "href": "wiki-tutorial-ubuntu2204/04"
-    },
-    {
-      "type": "link",
-      "label": "五、基础功能验证",
-      "href": "wiki-tutorial-ubuntu2204/05"
     }
   ],
   "openharmony/rk3568-15-6-inch-panel/RK3568_Industrial_board_15.6_inch": [
